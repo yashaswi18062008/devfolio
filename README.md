@@ -25,11 +25,11 @@ No JavaScript, frameworks or build tools are required.
 
 ## GitHub repository
 
-Repository URL: `https://github.com/your-username/devfolio` (replace `your-username` with your GitHub username).
+Repository URL: `https://github.com/yashaswi18062008/devfolio` (replace `your-username` with your GitHub username).
 
 ## GitHub Pages
 
-Live URL placeholder: `https://your-username.github.io/devfolio/` (replace `your-username` with your GitHub username after enabling GitHub Pages).
+Live URL placeholder: `https://yashaswi18062008.github.io/devfolio/` (replace `your-username` with your GitHub username after enabling GitHub Pages).
 
 ## Publish and submit
 

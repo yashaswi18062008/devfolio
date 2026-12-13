@@ -68,6 +68,11 @@ a:focus-visible {
   letter-spacing: -0.1em;
 }
 
+.wordmark {
+  font-size: 1.05rem;
+  letter-spacing: -0.04em;
+}
+
 .wordmark span,
 .footer-wordmark span {
   color: var(--brand);
@@ -949,6 +954,21 @@ h1 span,
 
   .social-links {
     gap: 18px;
+  }
+}
+
+@media (max-width: 360px) {
+  .wordmark {
+    font-size: 0.92rem;
+  }
+
+  .navigation-links {
+    gap: 10px;
+    font-size: 0.75rem;
+  }
+
+  .navigation-links .nav-contact {
+    padding-inline: 8px;
   }
 }
 
